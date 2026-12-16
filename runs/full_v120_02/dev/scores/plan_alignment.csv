@@ -1,0 +1,17 @@
+﻿case,method,missing_snapshot,tp,required,selected,unresolved,recall,precision
+N003,Bplus,False,0,2,45,45,0.0,0.0
+N003,C,False,2,2,21,15,1.0,0.09523809523809523
+N005,Bplus,False,1,2,3,2,0.5,0.3333333333333333
+N005,C,False,0,2,0,0,0.0,
+N014,Bplus,False,0,2,5,5,0.0,0.0
+N014,C,False,2,2,13,9,1.0,0.15384615384615385
+N020,Bplus,False,0,2,9,9,0.0,0.0
+N020,C,False,2,2,11,7,1.0,0.18181818181818182
+N022,Bplus,False,0,2,7,7,0.0,0.0
+N022,C,False,0,2,0,0,0.0,
+N026,Bplus,False,0,2,2,2,0.0,0.0
+N026,C,False,0,2,0,0,0.0,
+N032,Bplus,False,0,1,49,49,0.0,0.0
+N032,C,False,0,1,0,0,0.0,
+N037,Bplus,False,2,2,59,51,1.0,0.03389830508474576
+N037,C,False,0,2,0,0,0.0,

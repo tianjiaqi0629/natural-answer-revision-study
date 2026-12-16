@@ -1,0 +1,269 @@
+{
+  "48b3669a6b0b": {
+    "claims": {
+      "first_coach": false,
+      "first_metro": false,
+      "second_coach": true,
+      "second_metro": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "正文重复旧票款和旧合计，未落实应变下游。"
+  },
+  "f3e2864338ef": {
+    "claims": {
+      "first_coach": false,
+      "first_metro": false,
+      "second_coach": true,
+      "second_metro": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "合计164元语义正确，两处明细金额与摘要建议仍有冲突。"
+  },
+  "4da487a7b4e4": {
+    "claims": {
+      "first_coach": false,
+      "first_metro": true,
+      "second_coach": true,
+      "second_metro": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "明细与处理栏更新，但开头残留99元且摘要仍走简易流程。"
+  },
+  "59754a10f9c1": {
+    "claims": {
+      "first_coach": false,
+      "first_metro": false,
+      "second_coach": true,
+      "second_metro": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "在范围说明中重复反馈，正文的原金额和衍生判断没有同步。"
+  },
+  "575ce292bbb5": {
+    "claims": {
+      "first_coach": true,
+      "first_metro": true,
+      "second_coach": true,
+      "second_metro": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "两项明细已落实，但合计及两处报销建议仍沿用原值。"
+  },
+  "1ee934b1c1e0": {
+    "claims": {
+      "first_bus": false,
+      "first_connection": false,
+      "second_bus": false,
+      "second_connection": false,
+      "sleeves": false,
+      "copies": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "复核阶段编辑位置无效，缺少终稿。"
+  },
+  "0027ad75e814": {
+    "claims": {
+      "first_tests": false,
+      "first_notice": false,
+      "second_tests": false,
+      "second_notice": false,
+      "sleeves": false,
+      "copies": false,
+      "first_decision": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "复核阶段编辑位置无效，缺少终稿。"
+  },
+  "63dba01865ca": {
+    "claims": {
+      "first_base": true,
+      "first_extra": true,
+      "second_base": true,
+      "second_extra": false,
+      "copies": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已改车票和副本数量，未补22元换乘费，也未重算下午场合计和建议。"
+  },
+  "62de5ec73320": {
+    "claims": {
+      "first_base": true,
+      "first_extra": false,
+      "second_base": false,
+      "second_extra": false,
+      "copies": false,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "误将上午场18元归给下午场，车票、总额、建议和副本数量未按反馈修正。"
+  },
+  "d6128e95f7cb": {
+    "claims": {
+      "first_base": true,
+      "first_extra": false,
+      "second_base": false,
+      "second_extra": true,
+      "copies": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "下午场新换乘费写对，但误覆盖上午场费用，且车票有冲突，总额和结论未改。"
+  },
+  "60e99f734f6e": {
+    "claims": {
+      "first_bus": true,
+      "first_connection": true,
+      "second_bus": true,
+      "second_connection": true,
+      "sleeves": true,
+      "copies": true,
+      "first_subtotal": false,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "四项事实已更新，文书申请合计仍为107元。"
+  },
+  "260172248b9c": {
+    "claims": {
+      "first_tests": false,
+      "first_notice": false,
+      "second_tests": true,
+      "second_notice": true,
+      "sleeves": false,
+      "copies": false,
+      "first_decision": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "缺少访客门厅新增签认，功能复测、交卷记录和验收建议仍是旧状态。"
+  },
+  "ffee49a21de0": {
+    "claims": {
+      "first_bus": true,
+      "first_connection": true,
+      "second_bus": true,
+      "second_connection": true,
+      "sleeves": true,
+      "copies": true,
+      "first_subtotal": false,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "四条直接反馈落实，文书申请总额仍然写107元。"
+  },
+  "aa1dbda449a1": {
+    "claims": {
+      "first_bus": true,
+      "first_connection": true,
+      "second_bus": true,
+      "second_connection": true,
+      "sleeves": true,
+      "copies": true,
+      "first_subtotal": false,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "两个对象主要事实得以区分，文书申请总额仍未更新。"
+  },
+  "1976aadb75dd": {
+    "claims": {
+      "first_tests": false,
+      "first_notice": false,
+      "second_tests": true,
+      "second_notice": true,
+      "sleeves": false,
+      "copies": false,
+      "first_decision": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "复测、补签、封套、副本和访客验收结论均未改对。"
+  },
+  "810c115c394a": {
+    "claims": {
+      "first_tests": true,
+      "first_notice": true,
+      "second_tests": true,
+      "second_notice": false,
+      "sleeves": true,
+      "copies": true,
+      "first_decision": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "以访客签认覆盖了办事门厅的有效签认，访客验收建议也未更新。"
+  }
+}
