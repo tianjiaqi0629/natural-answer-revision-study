@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "travel_expense_2013_531",
+    "title": "中央和国家机关差旅费管理办法",
+    "issuer": "财政部",
+    "document_number": "财行〔2013〕531号",
+    "url": "https://www.gov.cn/gongbao/content/2014/content_2667621.htm",
+    "html_sha256": "3ab1b42259ea3a80dd4966660ce4709da5908415a897973519d9fd2c9f0ff7e1",
+    "evidence": [
+      {
+        "locator": "第二十四条",
+        "excerpt": "差旅费报销时应当提供出差审批单、机票、车票、住宿费发票等凭证。"
+      }
+    ],
+    "use": "取审批与票据分项核验作为背景。各案金额、简审限额与例外均在案内设定。"
+  },
+  {
+    "source_id": "procurement_acceptance_2016_205",
+    "title": "财政部关于进一步加强政府采购需求和履约验收管理的指导意见",
+    "issuer": "财政部",
+    "document_number": "财库〔2016〕205号",
+    "url": "https://www.mof.gov.cn/gp/xxgkml/gks/201612/t20161202_2511879.htm",
+    "html_sha256": "a1bd3a1c4236a714e8fc4cc0daccc7d3edfb9261f0eec799f8b16e06878133d0",
+    "evidence": [
+      {
+        "locator": "第四项",
+        "excerpt": "采购需求、项目验收标准和程序应当作为采购合同的附件。"
+      },
+      {
+        "locator": "第八项",
+        "excerpt": "验收时，应当按照采购合同的约定对每一项技术、服务、安全标准的履约情况进行确认。"
+      }
+    ],
+    "use": "取按合同逐项确认与留存材料作为背景。各案条件、评分与例外均在案内设定。"
+  }
+]
