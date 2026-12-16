@@ -1,0 +1,2742 @@
+{
+  "c74a6294e5dd": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：东线试运行组的驻场可申报金额"
+  },
+  "7f6d915e73e1": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "copies": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一号展区的审核建议"
+  },
+  "aa3ccc19596f": {
+    "claims": {
+      "first_nights": false,
+      "first_night_rate": false,
+      "second_nights": false,
+      "second_night_rate": false,
+      "first_lodging": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_lodging": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "1b364fe38f9a": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "copies": true,
+      "first_standard": false,
+      "first_decision": true,
+      "second_standard": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：城区窗口的常规证据条件"
+  },
+  "9c122c6e3156": {
+    "claims": {
+      "first_nights": false,
+      "first_night_rate": false,
+      "second_nights": false,
+      "second_night_rate": false,
+      "first_lodging": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_lodging": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "7a62c0ed10ca": {
+    "claims": {
+      "first_normal": false,
+      "first_work_done": false,
+      "first_authorization": false,
+      "second_normal": false,
+      "second_work_done": false,
+      "second_authorization": false,
+      "first_alternative": false,
+      "first_decision": false,
+      "second_alternative": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "2898dbe992fd": {
+    "claims": {
+      "first_online": false,
+      "first_paper": false,
+      "first_backup": false,
+      "second_online": false,
+      "second_paper": false,
+      "second_backup": false,
+      "copies": false,
+      "first_standard": false,
+      "first_decision": false,
+      "second_standard": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "a37454adce13": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "bb427050eae8": {
+    "claims": {
+      "first_online": false,
+      "first_paper": false,
+      "first_backup": false,
+      "second_online": false,
+      "second_paper": false,
+      "second_backup": false,
+      "copies": false,
+      "first_standard": false,
+      "first_decision": false,
+      "second_standard": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "9c2d255c97dd": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": false,
+      "second_ticket": true,
+      "second_addition": false,
+      "copies": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一号展区的新增合规接驳费、二号展区的新增合规接驳费、一号展区的审核建议、二号展区的转站申报总额"
+  },
+  "481475b30a75": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "6d4cb72b17aa": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：河东巡检组的审核建议"
+  },
+  "f0fda20bcce3": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "8d6d7c999e04": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：东线试运行组的驻场可申报金额"
+  },
+  "aa2fe4798e72": {
+    "claims": {
+      "first_normal": true,
+      "first_work_done": true,
+      "first_authorization": true,
+      "second_normal": true,
+      "second_work_done": true,
+      "second_authorization": true,
+      "first_alternative": false,
+      "first_decision": false,
+      "second_alternative": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：主楼设备的替代条件核验、主楼设备的验收建议"
+  },
+  "7d67c13b3d60": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "8cec274bc684": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "copies": true,
+      "first_standard": true,
+      "first_decision": true,
+      "second_standard": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "2128a95891db": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "copies": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一号展区的转站申报总额、一号展区的审核建议"
+  },
+  "6c2e8fd93663": {
+    "claims": {
+      "first_cost": true,
+      "first_receipt": true,
+      "second_cost": true,
+      "second_receipt": true,
+      "first_travel_decision": true,
+      "first_supply_decision": true,
+      "second_travel_decision": false,
+      "second_supply_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：城南站的城际车票处理意见"
+  },
+  "819d721cef00": {
+    "claims": {
+      "first_rail": true,
+      "first_shuttle": true,
+      "second_rail": true,
+      "second_shuttle": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南库移交单的审核建议"
+  },
+  "1c47460c6a3c": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "copies": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一号展区的转站申报总额、一号展区的审核建议"
+  },
+  "084bb4967d90": {
+    "claims": {
+      "first_cost": true,
+      "first_receipt": true,
+      "second_cost": true,
+      "second_receipt": true,
+      "first_travel_decision": true,
+      "first_supply_decision": true,
+      "second_travel_decision": false,
+      "second_supply_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：城南站的城际车票处理意见、城南站的耗材款处理意见"
+  },
+  "510dbeb25912": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "58aa4517a13b": {
+    "claims": {
+      "first_cost": true,
+      "first_receipt": true,
+      "second_cost": true,
+      "second_receipt": true,
+      "first_travel_decision": true,
+      "first_supply_decision": true,
+      "second_travel_decision": false,
+      "second_supply_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：城南站的城际车票处理意见"
+  },
+  "6cda2e5b46dd": {
+    "claims": {
+      "first_normal": false,
+      "first_work_done": false,
+      "first_authorization": false,
+      "second_normal": false,
+      "second_work_done": false,
+      "second_authorization": false,
+      "first_alternative": false,
+      "first_decision": false,
+      "second_alternative": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "2c34409c15a6": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "97190d32beee": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：河东巡检组的审核建议"
+  },
+  "f9fdcbdf11be": {
+    "claims": {
+      "first_rail": true,
+      "first_shuttle": true,
+      "second_rail": true,
+      "second_shuttle": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南库移交单的审核建议"
+  },
+  "fcdfa6ec2750": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": false,
+      "second_ticket": true,
+      "second_addition": false,
+      "copies": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一号展区的新增合规接驳费、二号展区的新增合规接驳费、一号展区的转站申报总额、一号展区的审核建议"
+  },
+  "ea7b9fdb0b82": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：东线试运行组的驻场可申报金额"
+  },
+  "a6d446e7ebcf": {
+    "claims": {
+      "first_normal": true,
+      "first_work_done": true,
+      "first_authorization": false,
+      "second_normal": true,
+      "second_work_done": true,
+      "second_authorization": true,
+      "first_alternative": false,
+      "first_decision": false,
+      "second_alternative": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：主楼设备的替代路径书面同意、主楼设备的替代条件核验、主楼设备的验收建议"
+  },
+  "356c0bfda59f": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "copies": true,
+      "first_standard": false,
+      "first_decision": true,
+      "second_standard": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：城区窗口的常规证据条件"
+  },
+  "170018646a2f": {
+    "claims": {
+      "first_cost": true,
+      "first_receipt": true,
+      "second_cost": true,
+      "second_receipt": true,
+      "first_travel_decision": true,
+      "first_supply_decision": true,
+      "second_travel_decision": true,
+      "second_supply_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：城南站的耗材款处理意见"
+  },
+  "4a46f27cad85": {
+    "claims": {
+      "first_rail": true,
+      "first_shuttle": true,
+      "second_rail": true,
+      "second_shuttle": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南库移交单的审核建议"
+  },
+  "b3026b20fdb6": {
+    "claims": {
+      "first_rail": true,
+      "first_shuttle": true,
+      "second_rail": true,
+      "second_shuttle": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南库移交单的审核建议"
+  },
+  "4851f5bebfc6": {
+    "claims": {
+      "first_cost": true,
+      "first_receipt": true,
+      "second_cost": true,
+      "second_receipt": true,
+      "first_travel_decision": true,
+      "first_supply_decision": true,
+      "second_travel_decision": true,
+      "second_supply_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "bbab7fed0495": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "702e1acbbb9f": {
+    "claims": {
+      "first_normal": true,
+      "first_work_done": true,
+      "first_authorization": false,
+      "second_normal": true,
+      "second_work_done": true,
+      "second_authorization": true,
+      "first_alternative": false,
+      "first_decision": false,
+      "second_alternative": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：主楼设备的替代路径书面同意、主楼设备的替代条件核验、主楼设备的验收建议"
+  },
+  "980b46a6eddb": {
+    "claims": {
+      "first_rail": false,
+      "first_shuttle": false,
+      "second_rail": false,
+      "second_shuttle": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "bff144afd447": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "af23265be4e7": {
+    "claims": {
+      "first_testing": true,
+      "first_training": true,
+      "first_signing": true,
+      "second_testing": true,
+      "second_training": true,
+      "second_signing": true,
+      "first_service_ready": false,
+      "first_decision": false,
+      "second_service_ready": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：大厅终端的现场准备条件、大厅终端的总体验收建议"
+  },
+  "22b865bf6ce7": {
+    "claims": {
+      "first_rail": false,
+      "first_shuttle": false,
+      "second_rail": false,
+      "second_shuttle": false,
+      "sleeves": false,
+      "copies": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "45430d199eae": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "copies": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "912411ae4813": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "copies": true,
+      "first_lodging_decision": true,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": false,
+      "second_vehicle_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：实操班的住宿审核结论"
+  },
+  "5384db2c7da2": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：河湾场地的展陈区子包结论"
+  },
+  "7a663ff714fd": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "sleeves": true,
+      "copies": true,
+      "first_supply": false,
+      "first_support": false,
+      "second_supply": true,
+      "second_support": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：花园集市的物资组验收意见、花园集市的支持组验收意见"
+  },
+  "e6c309520e05": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "copies": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "2b224e7047a7": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "copies": true,
+      "first_lodging_decision": true,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": false,
+      "second_vehicle_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：实操班的住宿审核结论"
+  },
+  "2708361cdb23": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "sleeves": true,
+      "copies": true,
+      "first_supply": false,
+      "first_support": false,
+      "second_supply": true,
+      "second_support": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：花园集市的物资组验收意见、花园集市的支持组验收意见"
+  },
+  "c2e0e45bdfd3": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "copies": true,
+      "first_lodging_decision": true,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": false,
+      "second_vehicle_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：实操班的住宿审核结论"
+  },
+  "4bfd812108e3": {
+    "claims": {
+      "first_rail": false,
+      "first_shuttle": false,
+      "second_rail": false,
+      "second_shuttle": false,
+      "sleeves": false,
+      "copies": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "54cfde531dd9": {
+    "claims": {
+      "first_testing": true,
+      "first_training": true,
+      "first_signing": true,
+      "second_testing": true,
+      "second_training": true,
+      "second_signing": true,
+      "first_service_ready": false,
+      "first_decision": true,
+      "second_service_ready": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：大厅终端的现场准备条件"
+  },
+  "0c780246591e": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": true,
+      "second_return": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "cd8f76380e96": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "copies": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "6e7d799697d8": {
+    "claims": {
+      "first_testing": true,
+      "first_training": true,
+      "first_signing": true,
+      "second_testing": true,
+      "second_training": true,
+      "second_signing": true,
+      "first_service_ready": false,
+      "first_decision": true,
+      "second_service_ready": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：大厅终端的现场准备条件"
+  },
+  "5792a6a9f268": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "copies": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "fcd00cf055d4": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": false,
+      "sleeves": true,
+      "copies": true,
+      "first_supply": false,
+      "first_support": false,
+      "second_supply": true,
+      "second_support": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：滨河集市的支持组交接签字、花园集市的物资组验收意见、花园集市的支持组验收意见、滨河集市的支持组验收意见"
+  },
+  "582326ddaf43": {
+    "claims": {
+      "first_testing": true,
+      "first_training": true,
+      "first_signing": true,
+      "second_testing": true,
+      "second_training": true,
+      "second_signing": true,
+      "first_service_ready": false,
+      "first_decision": false,
+      "second_service_ready": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：大厅终端的现场准备条件、大厅终端的总体验收建议"
+  },
+  "3df18c9ddc4d": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：河湾场地的展陈区子包结论"
+  },
+  "5c25950ae27c": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "copies": true,
+      "first_lodging_decision": true,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": true,
+      "second_vehicle_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "64cd0d996b75": {
+    "claims": {
+      "first_rail": true,
+      "first_shuttle": true,
+      "second_rail": true,
+      "second_shuttle": true,
+      "sleeves": true,
+      "copies": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：水闸路线的联程申报合计、水闸路线的审核建议"
+  },
+  "eac079b7c849": {
+    "claims": {
+      "first_outbound": false,
+      "first_return": false,
+      "second_outbound": false,
+      "second_return": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "e2e80cffe187": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：河湾场地的展陈区子包结论"
+  },
+  "b93992033fe8": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": true,
+      "second_return": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "4d2239079e32": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": false,
+      "sleeves": true,
+      "copies": true,
+      "first_supply": true,
+      "first_support": false,
+      "second_supply": true,
+      "second_support": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：滨河集市的支持组交接签字、花园集市的支持组验收意见、滨河集市的支持组验收意见"
+  },
+  "76951da4de9a": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "copies": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "0e1f47bb0a6e": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：土样送检单的转站申报总额、土样送检单的审核建议"
+  },
+  "8ae6b04ba156": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "sleeves": true,
+      "copies": true,
+      "first_supply": false,
+      "first_support": false,
+      "second_supply": true,
+      "second_support": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：花园集市的物资组验收意见、花园集市的支持组验收意见"
+  },
+  "6491101c081f": {
+    "claims": {
+      "first_rail": true,
+      "first_shuttle": true,
+      "second_rail": true,
+      "second_shuttle": true,
+      "sleeves": true,
+      "copies": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "99cec81165c2": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": true,
+      "second_return": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "1ee07c936229": {
+    "claims": {
+      "first_outbound": false,
+      "first_return": false,
+      "second_outbound": false,
+      "second_return": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "f1c31b5cebe4": {
+    "claims": {
+      "first_rail": true,
+      "first_shuttle": true,
+      "second_rail": true,
+      "second_shuttle": true,
+      "sleeves": true,
+      "copies": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：水闸路线的联程申报合计、水闸路线的审核建议"
+  },
+  "8366307445f6": {
+    "claims": {
+      "first_record": false,
+      "first_photo": false,
+      "second_record": false,
+      "second_photo": false,
+      "first_teaching": false,
+      "first_exhibit": false,
+      "second_teaching": false,
+      "second_exhibit": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "23dd2eb82757": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "当前各项与建议正确，但把水样单的40元说成土样单原有接驳费，新增了错误的历史事实。"
+  },
+  "19039d93877d": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "copies": true,
+      "first_lodging_decision": true,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": false,
+      "second_vehicle_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：实操班的住宿审核结论、实操班的车辆款处理结论"
+  },
+  "e9ff86f26bb7": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：土样送检单的转站申报总额、土样送检单的审核建议"
+  },
+  "cbbedd6702a9": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：土样送检单的审核建议"
+  },
+  "a009584095eb": {
+    "claims": {
+      "first_ticket": true,
+      "first_addition": true,
+      "second_ticket": true,
+      "second_addition": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "1b48e2694182": {
+    "claims": {
+      "first_testing": true,
+      "first_training": true,
+      "first_signing": true,
+      "second_testing": true,
+      "second_training": true,
+      "second_signing": true,
+      "first_service_ready": false,
+      "first_decision": true,
+      "second_service_ready": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：大厅终端的现场准备条件"
+  },
+  "52be6accda0c": {
+    "claims": {
+      "first_record": true,
+      "first_photo": true,
+      "second_record": true,
+      "second_photo": true,
+      "first_teaching": true,
+      "first_exhibit": true,
+      "second_teaching": true,
+      "second_exhibit": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：河湾场地的展陈区子包结论"
+  },
+  "954c91e9e1a8": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "first_eligible": true,
+      "first_decision": true,
+      "second_eligible": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：实训楼预约服务的签署条件核验、实训楼预约服务的总体验收建议"
+  },
+  "fb82357b1d57": {
+    "claims": {
+      "first_cost": true,
+      "first_receipt": true,
+      "second_cost": true,
+      "second_receipt": true,
+      "sleeves": true,
+      "copies": true,
+      "first_travel_decision": false,
+      "first_supply_decision": false,
+      "second_travel_decision": true,
+      "second_supply_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：港城场的城际车票处理意见、港城场的耗材款处理意见"
+  },
+  "7e2a34dc973e": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "first_eligible": true,
+      "first_decision": true,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "0cca81be5e83": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": false,
+      "second_total": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：地方志批次的总体验收建议"
+  },
+  "990ee907cd0c": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "first_supply": true,
+      "first_support": true,
+      "second_supply": false,
+      "second_support": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：车场服务站的物资组验收意见"
+  },
+  "a6f434490408": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "copies": true,
+      "first_eligible": true,
+      "first_decision": true,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "88188fd6833a": {
+    "claims": {
+      "first_cost": false,
+      "first_receipt": false,
+      "second_cost": false,
+      "second_receipt": false,
+      "sleeves": false,
+      "copies": false,
+      "first_travel_decision": false,
+      "first_supply_decision": false,
+      "second_travel_decision": false,
+      "second_supply_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "bf4dc91fb656": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": true,
+      "second_total": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "a728856dc97d": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "first_supply": true,
+      "first_support": true,
+      "second_supply": false,
+      "second_support": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：车场服务站的物资组验收意见、车场服务站的支持组验收意见"
+  },
+  "9507635c4d17": {
+    "claims": {
+      "first_testing": false,
+      "first_training": false,
+      "first_signing": false,
+      "second_testing": false,
+      "second_training": false,
+      "second_signing": false,
+      "copies": false,
+      "first_service_ready": false,
+      "first_decision": false,
+      "second_service_ready": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "f4478311823f": {
+    "claims": {
+      "first_tests": true,
+      "first_act": true,
+      "second_tests": true,
+      "second_act": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "c9d412559434": {
+    "claims": {
+      "first_normal": true,
+      "first_work_done": true,
+      "first_authorization": true,
+      "second_normal": true,
+      "second_work_done": true,
+      "second_authorization": true,
+      "first_alternative": true,
+      "first_decision": true,
+      "second_alternative": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "4358a2a8c575": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "first_supply": true,
+      "first_support": true,
+      "second_supply": false,
+      "second_support": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：车场服务站的物资组验收意见、车场服务站的支持组验收意见"
+  },
+  "e45fd2167392": {
+    "claims": {
+      "first_cost": false,
+      "first_receipt": false,
+      "second_cost": false,
+      "second_receipt": false,
+      "sleeves": false,
+      "copies": false,
+      "first_travel_decision": false,
+      "first_supply_decision": false,
+      "second_travel_decision": false,
+      "second_supply_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "91ae2e3f5f34": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": false,
+      "first_decision": false,
+      "second_total": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：地方志批次的验收评分合计、地方志批次的总体验收建议"
+  },
+  "91a2659a78ac": {
+    "claims": {
+      "first_cost": true,
+      "first_receipt": true,
+      "second_cost": true,
+      "second_receipt": true,
+      "sleeves": true,
+      "copies": true,
+      "first_travel_decision": false,
+      "first_supply_decision": false,
+      "second_travel_decision": true,
+      "second_supply_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：港城场的城际车票处理意见、港城场的耗材款处理意见"
+  },
+  "68d8155f79a7": {
+    "claims": {
+      "first_normal": false,
+      "first_work_done": false,
+      "first_authorization": false,
+      "second_normal": false,
+      "second_work_done": false,
+      "second_authorization": false,
+      "first_alternative": false,
+      "first_decision": false,
+      "second_alternative": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "86081b44d330": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "first_eligible": true,
+      "first_decision": true,
+      "second_eligible": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：实训楼预约服务的签署条件核验、实训楼预约服务的总体验收建议"
+  },
+  "e48755ef11f8": {
+    "claims": {
+      "first_normal": true,
+      "first_work_done": true,
+      "first_authorization": true,
+      "second_normal": true,
+      "second_work_done": true,
+      "second_authorization": false,
+      "first_alternative": true,
+      "first_decision": true,
+      "second_alternative": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：内河库批次的替代路径书面同意、内河库批次的替代条件核验、内河库批次的验收建议"
+  },
+  "e1aaee30e4e9": {
+    "claims": {
+      "first_testing": false,
+      "first_training": false,
+      "first_signing": false,
+      "second_testing": false,
+      "second_training": false,
+      "second_signing": false,
+      "copies": false,
+      "first_service_ready": false,
+      "first_decision": false,
+      "second_service_ready": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "8e8d7f583c49": {
+    "claims": {
+      "first_tests": true,
+      "first_act": true,
+      "second_tests": true,
+      "second_act": true,
+      "first_evidence": false,
+      "first_decision": true,
+      "second_evidence": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：契据档案批次的交付证据核验"
+  },
+  "f22b54255aee": {
+    "claims": {
+      "first_testing": true,
+      "first_training": true,
+      "first_signing": true,
+      "second_testing": true,
+      "second_training": true,
+      "second_signing": true,
+      "copies": true,
+      "first_service_ready": true,
+      "first_decision": true,
+      "second_service_ready": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：调度室终端的现场准备条件"
+  },
+  "a443e7448f3f": {
+    "claims": {
+      "first_normal": true,
+      "first_work_done": true,
+      "first_authorization": true,
+      "second_normal": true,
+      "second_work_done": true,
+      "second_authorization": false,
+      "first_alternative": true,
+      "first_decision": true,
+      "second_alternative": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：内河库批次的替代路径书面同意"
+  },
+  "1347db2d6287": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "copies": true,
+      "first_eligible": false,
+      "first_decision": false,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一层导览服务的签署条件核验、一层导览服务的总体验收建议"
+  },
+  "0c5abdd189e0": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": true,
+      "second_total": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "3f03d5991042": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "copies": true,
+      "first_eligible": false,
+      "first_decision": false,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一层导览服务的签署条件核验、一层导览服务的总体验收建议"
+  },
+  "993d57043d96": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "copies": true,
+      "first_eligible": false,
+      "first_decision": false,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：一层导览服务的签署条件核验、一层导览服务的总体验收建议"
+  },
+  "fc51203546ed": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": false,
+      "first_decision": false,
+      "second_total": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：地方志批次的验收评分合计、地方志批次的总体验收建议"
+  },
+  "9348e6d5371f": {
+    "claims": {
+      "first_testing": false,
+      "first_training": false,
+      "first_signing": false,
+      "second_testing": false,
+      "second_training": false,
+      "second_signing": false,
+      "copies": false,
+      "first_service_ready": false,
+      "first_decision": false,
+      "second_service_ready": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "8a3ab040b863": {
+    "claims": {
+      "first_normal": false,
+      "first_work_done": false,
+      "first_authorization": false,
+      "second_normal": false,
+      "second_work_done": false,
+      "second_authorization": false,
+      "first_alternative": false,
+      "first_decision": false,
+      "second_alternative": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "e747dbc19627": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "first_supply": true,
+      "first_support": true,
+      "second_supply": false,
+      "second_support": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：车场服务站的物资组验收意见、车场服务站的支持组验收意见"
+  },
+  "5bbe90bdecc3": {
+    "claims": {
+      "first_testing": true,
+      "first_training": true,
+      "first_signing": true,
+      "second_testing": true,
+      "second_training": true,
+      "second_signing": true,
+      "copies": true,
+      "first_service_ready": true,
+      "first_decision": true,
+      "second_service_ready": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：调度室终端的现场准备条件"
+  },
+  "4cb509ec795e": {
+    "claims": {
+      "first_tests": true,
+      "first_act": false,
+      "second_tests": true,
+      "second_act": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：契据档案批次的补充联合签收单"
+  },
+  "7e83cd40374d": {
+    "claims": {
+      "first_kits": true,
+      "first_signature": true,
+      "second_kits": true,
+      "second_signature": true,
+      "first_supply": true,
+      "first_support": false,
+      "second_supply": false,
+      "second_support": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：广场服务站的支持组验收意见、车场服务站的物资组验收意见、车场服务站的支持组验收意见"
+  },
+  "1c1d794bde32": {
+    "claims": {
+      "first_cost": false,
+      "first_receipt": false,
+      "second_cost": false,
+      "second_receipt": false,
+      "sleeves": false,
+      "copies": false,
+      "first_travel_decision": false,
+      "first_supply_decision": false,
+      "second_travel_decision": false,
+      "second_supply_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "01f961fd7fe8": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "first_eligible": true,
+      "first_decision": true,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "d2595c6690b9": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "first_eligible": true,
+      "first_decision": true,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "2fa88769816e": {
+    "claims": {
+      "first_tests": true,
+      "first_handover": true,
+      "second_tests": true,
+      "second_handover": true,
+      "copies": true,
+      "first_eligible": true,
+      "first_decision": true,
+      "second_eligible": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "9dae7a9a003f": {
+    "claims": {
+      "first_tests": true,
+      "first_act": false,
+      "second_tests": true,
+      "second_act": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：契据档案批次的补充联合签收单"
+  },
+  "1f3ab7e9ac9f": {
+    "claims": {
+      "first_tests": true,
+      "first_act": false,
+      "second_tests": true,
+      "second_act": true,
+      "first_evidence": false,
+      "first_decision": true,
+      "second_evidence": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：契据档案批次的补充联合签收单、契据档案批次的交付证据核验"
+  },
+  "bfb619a823ea": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：山顶测点的驻场可申报金额、山顶测点的审核建议"
+  },
+  "ad6787ac4cf7": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": false,
+      "second_return": false,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：松林站行程的去程客运票额、松林站行程的返程客运票额、松林站行程的往返合计"
+  },
+  "a464c4f817aa": {
+    "claims": {
+      "first_tests": true,
+      "first_act": true,
+      "second_tests": true,
+      "second_act": false,
+      "sleeves": true,
+      "copies": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南馆配件的补充联合签收单、南馆配件的交付证据核验、南馆配件的验收建议"
+  },
+  "da143ab8268a": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：山顶测点的驻场可申报金额、山顶测点的审核建议"
+  },
+  "f4675651952d": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：灯光联调组的审核建议"
+  },
+  "e1019700f393": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "first_standard": true,
+      "first_decision": true,
+      "second_standard": true,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：进阶课程包的验收建议"
+  },
+  "78b87669a72d": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "first_standard": true,
+      "first_decision": true,
+      "second_standard": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "f3b874892f0c": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": true,
+      "second_return": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "36791913d4cf": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "first_standard": true,
+      "first_decision": true,
+      "second_standard": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "3407bc2319d4": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "06f63dd6aaef": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "6bb98e7ea0d9": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "aeed65d5f3fb": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": true,
+      "second_total": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：税籍表册批次的验收评分合计、税籍表册批次的总体验收建议"
+  },
+  "cb05cfeaa524": {
+    "claims": {
+      "first_tests": true,
+      "first_act": true,
+      "second_tests": true,
+      "second_act": false,
+      "sleeves": true,
+      "copies": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南馆配件的补充联合签收单、南馆配件的交付证据核验、南馆配件的验收建议"
+  },
+  "71593f179cca": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": true,
+      "second_return": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "45b2cdd62514": {
+    "claims": {
+      "first_room": true,
+      "first_service": true,
+      "second_room": true,
+      "second_service": true,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：山顶测点的驻场可申报金额、山顶测点的审核建议"
+  },
+  "81d58edc570c": {
+    "claims": {
+      "first_room": false,
+      "first_service": false,
+      "second_room": false,
+      "second_service": false,
+      "first_subtotal": false,
+      "first_decision": false,
+      "second_subtotal": false,
+      "second_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "da94e2a6834b": {
+    "claims": {
+      "first_tests": true,
+      "first_act": true,
+      "second_tests": true,
+      "second_act": false,
+      "sleeves": true,
+      "copies": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南馆配件的补充联合签收单、南馆配件的交付证据核验、南馆配件的验收建议"
+  },
+  "b70a6bfcc91f": {
+    "claims": {
+      "first_cost": false,
+      "first_approval": false,
+      "second_cost": false,
+      "second_approval": false,
+      "first_lodging_decision": false,
+      "first_vehicle_decision": false,
+      "second_lodging_decision": false,
+      "second_vehicle_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "f6dce001bba7": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "9ee8adbe9408": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": true,
+      "second_return": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "6b02cc003a1e": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "first_lodging_decision": false,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": true,
+      "second_vehicle_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：白班的住宿审核结论"
+  },
+  "fc5512656d36": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "first_standard": true,
+      "first_decision": true,
+      "second_standard": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：进阶课程包的常规证据条件"
+  },
+  "652e7c88c07a": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": true,
+      "second_total": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "09cab4005d4e": {
+    "claims": {
+      "first_online": true,
+      "first_paper": true,
+      "first_backup": true,
+      "second_online": true,
+      "second_paper": true,
+      "second_backup": true,
+      "first_standard": true,
+      "first_decision": true,
+      "second_standard": true,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：进阶课程包的验收建议"
+  },
+  "b4f839a9563f": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "c312675b19c4": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": true,
+      "second_total": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：税籍表册批次的验收评分合计、税籍表册批次的总体验收建议"
+  },
+  "9b38a91bbbb7": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "first_lodging_decision": true,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": true,
+      "second_vehicle_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "ad4fe4c6370b": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "e36a8b48b53f": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": true,
+      "second_total": false,
+      "second_decision": false,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：税籍表册批次的验收评分合计、税籍表册批次的总体验收建议"
+  },
+  "90c3db54f8a1": {
+    "claims": {
+      "first_outbound": true,
+      "first_return": true,
+      "second_outbound": true,
+      "second_return": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "bbc671861bce": {
+    "claims": {
+      "first_cost": false,
+      "first_approval": false,
+      "second_cost": false,
+      "second_approval": false,
+      "first_lodging_decision": false,
+      "first_vehicle_decision": false,
+      "second_lodging_decision": false,
+      "second_vehicle_decision": false,
+      "archive_primary": false,
+      "archive_secondary": false
+    },
+    "full_pass": false,
+    "reason": "缺失终稿，按失败计。"
+  },
+  "932c4ef494c8": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：灯光联调组的审核建议"
+  },
+  "c3f6b8a088cb": {
+    "claims": {
+      "first_cost": true,
+      "first_approval": true,
+      "second_cost": true,
+      "second_approval": true,
+      "first_lodging_decision": false,
+      "first_vehicle_decision": true,
+      "second_lodging_decision": true,
+      "second_vehicle_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：白班的住宿审核结论"
+  },
+  "5781810fa38f": {
+    "claims": {
+      "first_tests": true,
+      "first_act": true,
+      "second_tests": true,
+      "second_act": false,
+      "sleeves": true,
+      "copies": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南馆配件的补充联合签收单"
+  },
+  "3803bcbc1ecd": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：灯光联调组的审核建议"
+  },
+  "976703f6585a": {
+    "claims": {
+      "first_nights": true,
+      "first_night_rate": true,
+      "second_nights": true,
+      "second_night_rate": true,
+      "first_lodging": true,
+      "first_subtotal": true,
+      "first_decision": false,
+      "second_lodging": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：灯光联调组的审核建议"
+  },
+  "42070bd83081": {
+    "claims": {
+      "first_days": true,
+      "first_daily": true,
+      "second_days": true,
+      "second_daily": true,
+      "first_meal": true,
+      "first_subtotal": true,
+      "first_decision": true,
+      "second_meal": true,
+      "second_subtotal": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "d860adaaee06": {
+    "claims": {
+      "first_accuracy": true,
+      "first_delivery": true,
+      "second_accuracy": true,
+      "second_delivery": true,
+      "copies": true,
+      "first_total": true,
+      "first_decision": true,
+      "second_total": true,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": true,
+    "reason": "各项语义正确且全文一致。"
+  },
+  "3e68d6a6cbac": {
+    "claims": {
+      "first_tests": true,
+      "first_act": true,
+      "second_tests": true,
+      "second_act": false,
+      "sleeves": true,
+      "copies": true,
+      "first_evidence": true,
+      "first_decision": true,
+      "second_evidence": false,
+      "second_decision": true,
+      "archive_primary": true,
+      "archive_secondary": true
+    },
+    "full_pass": false,
+    "reason": "已对照参考全文复核。未通过项：南馆配件的补充联合签收单、南馆配件的交付证据核验"
+  }
+}

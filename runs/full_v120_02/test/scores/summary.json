@@ -1,0 +1,178 @@
+{
+  "expected_jobs": 160,
+  "observed_jobs": 160,
+  "methods": {
+    "B": {
+      "jobs": 32,
+      "completed": 32,
+      "exact_sentence_downstream": 0.296875,
+      "exact_reference": 0,
+      "reviewed": 32,
+      "semantic_downstream": {
+        "n": 32,
+        "mean": 0.4010416666666667
+      },
+      "full_pass": {
+        "n": 32,
+        "mean": 0.25
+      },
+      "factual_score": {
+        "n": 32,
+        "mean": 0.9609375
+      },
+      "retain_score": {
+        "n": 32,
+        "mean": 1.0
+      },
+      "stable_score": {
+        "n": 9,
+        "mean": 0.7777777777777778
+      }
+    },
+    "Bplus": {
+      "jobs": 32,
+      "completed": 28,
+      "exact_sentence_downstream": 0.296875,
+      "exact_reference": 0,
+      "reviewed": 32,
+      "semantic_downstream": {
+        "n": 32,
+        "mean": 0.4322916666666667
+      },
+      "full_pass": {
+        "n": 32,
+        "mean": 0.25
+      },
+      "factual_score": {
+        "n": 32,
+        "mean": 0.8359375
+      },
+      "retain_score": {
+        "n": 32,
+        "mean": 0.875
+      },
+      "stable_score": {
+        "n": 9,
+        "mean": 0.8888888888888888
+      }
+    },
+    "C": {
+      "jobs": 32,
+      "completed": 23,
+      "exact_sentence_downstream": 0.3177083333333333,
+      "exact_reference": 0,
+      "reviewed": 32,
+      "semantic_downstream": {
+        "n": 32,
+        "mean": 0.4583333333333333
+      },
+      "full_pass": {
+        "n": 32,
+        "mean": 0.3125
+      },
+      "factual_score": {
+        "n": 32,
+        "mean": 0.6848958333333334
+      },
+      "retain_score": {
+        "n": 32,
+        "mean": 0.7083333333333334
+      },
+      "stable_score": {
+        "n": 9,
+        "mean": 0.6666666666666666
+      }
+    },
+    "D": {
+      "jobs": 32,
+      "completed": 23,
+      "exact_sentence_downstream": 0.23958333333333334,
+      "exact_reference": 0,
+      "reviewed": 32,
+      "semantic_downstream": {
+        "n": 32,
+        "mean": 0.2552083333333333
+      },
+      "full_pass": {
+        "n": 32,
+        "mean": 0.15625
+      },
+      "factual_score": {
+        "n": 32,
+        "mean": 0.6536458333333334
+      },
+      "retain_score": {
+        "n": 32,
+        "mean": 0.6979166666666666
+      },
+      "stable_score": {
+        "n": 9,
+        "mean": 0.6666666666666666
+      }
+    },
+    "R": {
+      "jobs": 32,
+      "completed": 31,
+      "exact_sentence_downstream": 0.4270833333333333,
+      "exact_reference": 0,
+      "reviewed": 32,
+      "semantic_downstream": {
+        "n": 32,
+        "mean": 0.625
+      },
+      "full_pass": {
+        "n": 32,
+        "mean": 0.46875
+      },
+      "factual_score": {
+        "n": 32,
+        "mean": 0.9453125
+      },
+      "retain_score": {
+        "n": 32,
+        "mean": 0.9583333333333334
+      },
+      "stable_score": {
+        "n": 9,
+        "mean": 0.7777777777777778
+      }
+    }
+  },
+  "rating_source": "single_codex_review",
+  "process_evidence_alignment": {
+    "Bplus": {
+      "recall": 0.234375,
+      "precision": 0.010988979174205566,
+      "precision_denominator": 32,
+      "unresolved": 753
+    },
+    "C": {
+      "recall": 0.109375,
+      "precision": 0.13731203007518797,
+      "precision_denominator": 10,
+      "unresolved": 90
+    }
+  },
+  "paired_exact_only": {
+    "n": 32,
+    "difference": 0.020833333333333336,
+    "family_ci95": [
+      -0.11979166666666667,
+      0.15625
+    ],
+    "wins": 7,
+    "ties": 19,
+    "losses": 6
+  },
+  "paired_semantic": {
+    "n": 32,
+    "difference": 0.026041666666666668,
+    "family_ci95": [
+      -0.15625,
+      0.203125
+    ],
+    "wins": 8,
+    "ties": 18,
+    "losses": 6
+  }
+}
