@@ -1,0 +1,21 @@
+{
+  "version": "1.2.0",
+  "seed": 20261203,
+  "split_counts": {
+    "dev": 8,
+    "test": 32
+  },
+  "public_fields": [
+    "case_id",
+    "split",
+    "original_answer",
+    "feedback"
+  ],
+  "public_data": "cases.jsonl",
+  "reference_data": "gold/labels.jsonl",
+  "hashes": {
+    "cases.jsonl": "bdee0c75cf82c97af00c2c8077a37aaf2d54740f6f2f23e489a0e6affb6b5de8",
+    "gold/labels.jsonl": "c82533473038f881e7b1947a3a37b5b83cde00faeafad891948fb1b37734a56d",
+    "gold/sources.json": "39ba48e8a9f28e193f5ffbef17cca7594a7bbf50dad461405017b32fd3c18bee"
+  }
+}
