@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.gguf
+*.log
+*.stdout
+.env
+.venv/
+runtime/
+Thumbs.db
+.DS_Store
+/runs/dev_v120_01/
+/runs/full_v120_02/calibration/
+/runs/full_v120_02/*/N*/
+/runs/full_v120_02/dev/runner_snapshot.py
